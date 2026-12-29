@@ -1,6 +1,6 @@
 import S from '@sanity/desk-tool/structure-builder'
 
-import { MdCollections } from 'react-icons/all'
+import { MdCollections } from 'react-icons/md'
 
 export default S.listItem()
   .title('Projects')

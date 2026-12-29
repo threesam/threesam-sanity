@@ -1,6 +1,6 @@
 import S from '@sanity/desk-tool/structure-builder'
 
-import { MdBook } from 'react-icons/all'
+import { MdBook } from 'react-icons/md'
 
 export default S.listItem()
   .title('Categories')
