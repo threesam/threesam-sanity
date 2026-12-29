@@ -8,7 +8,7 @@
   "license": "UNLICENSED",
   "scripts": {
     "start": "sanity start",
-    "build": "sanity build && node check-public.cjs"
+    "build": "node fix-login-markup.cjs && sanity build && node check-public.cjs"
   },
   "keywords": [
     "sanity"
