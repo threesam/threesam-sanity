@@ -30,16 +30,5 @@ export default {
         height: 'auto'
       }
     }
-    // {
-    //   name: 'document-list',
-    //   options: {
-    //     title: 'Last edited documents',
-    //     order: '_updatedAt desc',
-    //   },
-    //   layout: {
-    //     width: 'auto',
-    //     height: 'medium'
-    //   }
-    // },
   ]
 }
