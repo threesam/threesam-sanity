@@ -1,5 +1,5 @@
 import S from '@sanity/desk-tool/structure-builder'
-import { MdSettings } from 'react-icons/all'
+import { MdSettings } from 'react-icons/md'
 
 export default S.listItem()
   .title('Settings')
